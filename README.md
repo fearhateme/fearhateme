@@ -1,16 +1,18 @@
-## Hi there 👋
+Привет, я asd
+ Студент техникума, будущий разработчик веб-приложений<br>
 
-<!--
-**fearhateme/fearhateme** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+-  Учусь техникуме
+-  Только начинаю путь в программировании, сейчас упор на HTML и CSS
+- Изучаю PHP, работу с формами и загрузкой файлов
+-  Цель: научиться делать современные адаптивные сайты и веб-приложения
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Что умею и изучаю:**
+
+- Вёрстка страниц на HTML и CSS, интерактив на CSS
+- Основы PHP: формы, методы GET и POST, загрузка файлов
+- Создание сайта на WordPress
+- Дизайн интерфейсов в Figma: иконки, кнопки
+- Проектирование баз данных: нормализация, ERWin, SQL-запросы
+- Основы компьютерных сетей: Cisco Packet Tracer, DNS, HTTP/HTTPS
+
